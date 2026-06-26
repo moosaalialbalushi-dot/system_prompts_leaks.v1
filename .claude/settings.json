@@ -1,0 +1,14 @@
+{
+  "description": "Configuration for Claude Code working with the System Prompts Leaks repository",
+  "permissions": [
+    "bash.read_only",
+    "edit.text",
+    "read.files",
+    "write.text",
+    "git.all"
+  ],
+  "environment": {
+    "GIT_COMMITTER_NAME": "Claude Code",
+    "GIT_COMMITTER_EMAIL": "noreply@anthropic.com"
+  }
+}
